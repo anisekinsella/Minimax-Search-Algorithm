@@ -276,8 +276,9 @@ while True:
 ```
 # OUTPUT :
 
-![alt text](<Screenshot 2026-11-19 084338.png>)
-![alt text](<Screenshot 2026-11-19 084346.png>)
+<img width="361" height="722" alt="image" src="https://github.com/user-attachments/assets/ed1123f4-1c92-4f5c-8622-2368bfb05ebc" />
+<img width="366" height="565" alt="image" src="https://github.com/user-attachments/assets/f9393990-0c85-4bde-a418-df026dabce1d" />
+
 
 <h2>Result:</h2>
 <p>Thus,Implementation of  Minimax Search Algorithm for a Simple TIC-TAC-TOE game wasa done successfully.</p>
